@@ -6,7 +6,7 @@
     "typecheck": "tsc -b tsconfig.json"
   },
   "devDependencies": {
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "dependencies": {
     "abcjs": "6.7.3"
